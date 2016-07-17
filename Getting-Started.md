@@ -12,7 +12,7 @@ Also we recommend to use [Visual Studio Code](https://code.visualstudio.com) as 
 Unzip downloaded folder with Kratos and go to **demo** folder and open it in **Visual Studio Code**. This folder contains our starter kit with all materials for tutorial.
 
 Open terminal in **VS Code** using `CTRL + ~` or `View > Integrated terminal` and type there:
-```
+```bash
 npm install
 ```
 This will install build utilities, typescript necessary modules.
@@ -20,7 +20,7 @@ This will install build utilities, typescript necessary modules.
 
 ### Creating an app
 Create a new file **index.html** with simple HTML markup:
-```
+```html
 <!doctype HTML>
 <html>
   <head>
@@ -38,7 +38,7 @@ In this document we have a div with id **app** where our app will be located and
 Now we have to create script file where we will use Kratos to show elements on page.
 In this example we will use **TypeScript** and will transpile it to plain JavaScript.
 Lets create file **app.ts** with this contents:
-```
+```typescript
 // In this example we use local libraries from starter kit.
 // If you're using npm, import from 'kratos/ui'
 
@@ -80,7 +80,7 @@ app.controls.add(simpleButton);
 ```
 
 Now it's time to build our application. In this example we use **Gulp** with prepared config. To run it you can use prepared task configuration for VSCode in file **tasks.json** or open Terminal and type:
-```
+```bash
 gulp make
 ```
 You will see generated **app.js** file and now you can open **index.html** in your browser and see the result.
